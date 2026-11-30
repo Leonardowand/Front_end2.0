@@ -6,45 +6,50 @@
     --raio-borda: 8px;
 }
 
+* {
+    box-sizing: border-box;
+}
 
-body{
+body {
+    margin: 0;
+    padding: 0 16px 32px;
     color: #000000;
     background-color: #f1f0f0;
-    font-family: Arial, Helvetica, sans-serif
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.55;
+    overflow-x: hidden;
 }
 
-h2{
-    font-size: 1.5rem; /* ajuste o tamanho da fonte conforme pedido no exercício */
-    margin-top: 40px; /*cria distancia e espaço do h2 para borda*/
-    margin-bottom: 20px;
+h2 {
+    font-size: 1.35rem;
+    margin-top: 28px;
+    margin-bottom: 14px;
 }
-
-
 
 .container-veiculos {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
+    grid-template-columns: 1fr;
+    gap: 16px;
     width: 100%;
-    margin-top: 30px;
+    margin-top: 20px;
 }
 
 .container-veiculos .bloco-veiculo {
-
     background-color: #ffffff;
     border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    padding: 20px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+    border-radius: var(--raio-borda);
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     display: none;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform 0.3s ease, box-shadow 0.3s ease; /* adiciona transições suaves */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
     max-width: 500px;
-    margin: 20px auto;
+    margin: 0 auto;
 }
 
-.container-veiculos .bloco-veiculo.ativo{
+.container-veiculos .bloco-veiculo.ativo {
     display: flex;
 }
 
@@ -53,77 +58,102 @@ h2{
     height: auto;
     object-fit: cover;
     border-radius: 6px;
-   margin-bottom: 15px;
+    margin-bottom: 14px;
 }
 
 .container-veiculos .bloco-veiculo:hover {
-    transform: translateY(-6px); /* levanta o card ao passar o mouse */
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* aumenta a sombra para dar profundidade */
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
-
-
 
 header h1 {
     background-color: #f1f0f0;
-    padding: 20px;
-    text-align: center; /* centralizar apenas o título */
+    padding: 16px 8px;
+    margin: 0;
+    font-size: 1.55rem;
+    text-align: center;
 }
 
-/*flexbox para navegação */
+/* Flexbox para navegação */
 header nav ul {
     display: flex;
-    justify-content: center; /* centraliza os links horizontalmente */
-    gap: 20px; /* espaçamento entre os links */
-    padding: 15px;
-    background-color:#000000;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    margin: 0;
+    background-color: #000000;
+    border-radius: var(--raio-borda);
 }
 
 header nav li {
     list-style: none;
     color: white;
     font-weight: bold;
-    transition: transform 0.3s ease; /* adiciona uma transição suave */
+    font-size: 0.92rem;
+    padding: 6px 10px;
+    transition: transform 0.3s ease, color 0.3s ease;
 }
 
-/*hover exigido passo 1 aula 07*/
 header nav ul li:hover {
-    color:#caf6bc;
-    transform: scale(1.1); /* aumenta o tamanho do link ao passar o mouse */
+    color: #caf6bc;
+    transform: scale(1.05);
 }
 
- /*estilizando o formulário */
-.form{
+/* Estilizando o formulário */
+.form {
     color: #ffffff;
     background-color: #000000;
     border-radius: var(--raio-borda);
     padding: var(--espacamento-padrao);
+    width: 100%;
     max-width: 600px;
     margin: 20px auto;
 }
-    #formulario-estilo {
-     border: 2px solid var(--cor-secundaria);
-    }
 
+.form input,
+.form select,
+.form textarea,
+.form button {
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.form button {
+    margin-bottom: 0;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulario-estilo {
+    border: 2px solid var(--cor-secundaria);
+}
 
 .container-midia {
     display: flex;
     flex-direction: column;
-    align-items: center; /*alinhar video horizontalmente*/
-    justify-content: center; 
+    align-items: center;
+    justify-content: center;
     text-align: center;
-    margin-top: 30px;
+    width: 100%;
+    margin-top: 24px;
 }
 
-/*aumentar o tamanho do video e dar um espaçamento bonito*/
+/* Vídeo responsivo no celular */
 .container-midia video {
-    width: 640px; /* largura do vídeo */
-    height: 360px; /* altura do vídeo */
-    margin-top: 10px; /* espaçamento acima do vídeo */
-    border-radius: 10px; /* bordas arredondadas */
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* sombra para dar profundidade */
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-/*passo 7 aula 06*/
 a:link {
     color: var(--cor-secundaria);
     text-decoration: none;
@@ -144,14 +174,11 @@ a:active {
     text-decoration: underline;
 }
 
-footer h3{
+footer h3 {
     text-align: center;
-    margin-top: 70px;
-
-}
-footer p{
-
-    margin-top: 50px;
+    margin-top: 40px;
 }
 
-
+footer p {
+    margin-top: 20px;
+}
