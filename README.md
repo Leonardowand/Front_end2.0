@@ -25,4 +25,20 @@ Destina-se a viajantes indecisos que buscam comparar opções de deslocamento de
 ## Decisões de privacidade, acessibilidade e sustentabilidade
 * **Privacidade:** o projeto evita coletar ou reter dados pessoais desnecessários; em testes ou demonstrações, devem ser usados apenas dados fictícios, em alinhamento às boas práticas ligadas à LGPD (Lei nº 13.709/2018, Art. 6º, III — princípio da necessidade).
 * **Acessibilidade:** a navegação interna agiliza o acesso às seções; como melhoria futura, recomenda-se adicionar descrição textual próxima ao vídeo sem áudio e reforçar o foco visível por teclado.
+
+
+
 * **Sustentabilidade digital:** navegação na mesma página, cards objetivos com 3 prós e 3 contras, vídeo sem faixa de áudio e arquivos leves ajudam a evitar carregamento e processamento desnecessários.
+
+
+
+## Prints
+
+**celular**
+
+<img width="810" height="1599" alt="image" src="https://github.com/user-attachments/assets/c9795593-b696-4a62-a80c-f8de1e9cbfaa" />
+
+**PC**
+
+<img width="1905" height="1078" alt="Captura de tela 2026-11-30 143914" src="https://github.com/user-attachments/assets/a6fa6419-0bfd-4358-997b-3b63dbbad4d3" />
+
